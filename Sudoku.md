@@ -1,7 +1,5 @@
 ``````# Sudoku
 
-***
-
 The project is a sudoku solver. It solves the sudoku with input in file (examples are presented) using backtracking.
 
 The pseudo-code for the solver is next:

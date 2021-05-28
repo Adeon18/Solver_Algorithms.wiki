@@ -10,7 +10,6 @@ SOLVE(grid) {
   find an empty cell
   if there are no empty cells:
      return True
-  initialize coordinates x and y of an empty cell
 
   for i:=1 to 9 do
       if it is safe to place i to empty cell:

@@ -3,8 +3,8 @@
 The project is a sudoku solver. It solves the sudoku with input in file (examples are presented) using backtracking (and recursion).
 
 The pseudo-code for the solver is next:
-
-```SOLVE(grid) {
+```
+SOLVE(grid) {
   find an empty cell
   if there are no empty cells:
      return True
@@ -17,4 +17,4 @@ The pseudo-code for the solver is next:
           else:
               make cell empty again
    return False
-}```
+}

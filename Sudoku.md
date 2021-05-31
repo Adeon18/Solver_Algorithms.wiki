@@ -12,7 +12,7 @@ An example of the grid used in the project:
 6 1 0 9 0 0 4 2 7
 8 0 7 1 0 0 0 0 0
 0 0 3 0 0 5 0 8 0
-
+```
 
 The pseudo-code for the solver is next:
 ```

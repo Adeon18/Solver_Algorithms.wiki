@@ -1,6 +1,6 @@
 For realization for the maze solver class ```Maze``` is created.
 It has 8 functions:
-* init:
+```__init___```
 It takes the name of the file with the maze and the visualization parameter which is set to True by default.
 
 The file with maze should have the next structure:

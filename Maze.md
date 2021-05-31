@@ -5,10 +5,10 @@ It has 8 functions.
 ```__init___``` takes the name of the file with the maze and the visualization parameter which is set to True by default.
 
 The file with maze should have the next structure:
-    * the starting position is marked as ```-1```, AssertionError if not found;
-    * the ending position is marked as ```2```, AssertionError if not found;  
-    * the walls are marked as ```1```;
-    * the empty position is marked as ```0```.
+* the starting position is marked as ```-1```, AssertionError if not found;
+* the ending position is marked as ```2```, AssertionError if not found;  
+* the walls are marked as ```1```;
+* the empty position is marked as ```0```.
 
 Here is an example:
 ```

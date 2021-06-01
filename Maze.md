@@ -120,4 +120,4 @@ And with the visualization parameter set to true:
 ***
 
 
-The given realization of the Maze solver uses `[turtle](https://docs.python.org/3/library/turtle.html) and [dataclasses](https://docs.python.org/3/library/dataclasses.html) python modules, and ```lliststack``` module implementation of which was provided on lessons of the Fundamentals of Programming at UCU.
+The given realization of the Maze solver uses [turtle](https://docs.python.org/3/library/turtle.html) and [dataclasses](https://docs.python.org/3/library/dataclasses.html) python modules, and ```lliststack``` module implementation of which was provided on lessons of the Fundamentals of Programming at UCU.

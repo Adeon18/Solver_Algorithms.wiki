@@ -3,10 +3,10 @@ Given an undirected graph and a number of colors, determines if the graph can be
 
 ###  Input 
 Adjacency matrix: 
-0 1 1 1
-1 0 1 1
-1 1 0 1
-1 1 1 0
+0 1 1 1<br />
+1 0 1 1<br />
+1 1 0 1<br />
+1 1 1 0<br />
 
 ###  Output for number of colors = 4:
 Solution exists and here are the assigned colours:

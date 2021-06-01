@@ -115,9 +115,9 @@ For the file with the content shown in the example above, the final maze will lo
 ```
 
 And with the visualization parameter set to true:
-![solved maze](file:///home/alina/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8/%D0%94%D0%B8%D1%81%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%B0%20%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0/cs_project2/maze_solved.png)
+![solved maze](https://github.com/Adeon18/Solver_Algorithms/blob/main/images/maze_solved.png)
 
 ***
 
 
-The given realization of the Maze solver uses ```turtle``` and ```dataclasses``` python modules, and ```lliststack``` module implementation of which was provided on lessons of the Fundamentals of Programming.
+The given realization of the Maze solver uses `[turtle](https://docs.python.org/3/library/turtle.html) and [dataclasses](https://docs.python.org/3/library/dataclasses.html) python modules, and ```lliststack``` module implementation of which was provided on lessons of the Fundamentals of Programming at UCU.

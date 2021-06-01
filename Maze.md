@@ -79,15 +79,13 @@ If the visualization parameter is set to True, then at each step of the move sel
 
 
 
+
+
 ## class _CellPosition
 - private data class for holding a cell position.
     Attributes:
 * ```row```: The row of a certain cell position.
 * ```col```: The column of a certain cell position.
-
-
-***
-To enable visualization, ```text```, ```box``` and ```drawMaze``` functions are implemented, which are taken from the [given resourse](https://trinket.io/python/6ec2ecb76b) and are used not for the algorithm, but for visualization.
 
 
 ***
@@ -121,3 +119,6 @@ And with the visualization parameter set to true:
 
 
 The given realization of the Maze solver uses [turtle](https://docs.python.org/3/library/turtle.html) and [dataclasses](https://docs.python.org/3/library/dataclasses.html) python modules, and ```lliststack``` module implementation of which was provided on lessons of the Fundamentals of Programming at UCU.
+
+
+To enable visualization, ```text```, ```box``` and ```drawMaze``` functions are implemented, which are taken from the [given resourse](https://trinket.io/python/6ec2ecb76b) and are used not for the algorithm, but for visualization.

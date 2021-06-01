@@ -113,6 +113,8 @@ For the file with the content shown in the example above, the final maze will lo
 ```
 
 And with the visualization parameter set to true:
+
+
 ![solved maze](https://github.com/Adeon18/Solver_Algorithms/blob/main/images/maze_solved.png)
 
 ***

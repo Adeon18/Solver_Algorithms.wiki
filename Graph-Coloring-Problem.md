@@ -19,6 +19,11 @@ Congratulations!<br />
 ###  Output for number of colors = 3:<br />
 It is not possible to colour given graph in this number of colours.
 
+### Algorithm using backtracking:
+1. Read matrix from file and convert it to the ditionary of vertices.
+2. Pass to the recursive function number of colors and number of vertex (number of vertex = 0 at the beginning), then check every vertex which colour it is safe to give by the is_safe function. 
+3. Return results with the colors assigned to every Vertex if possible. If graph cannot be coloured in given number of colors, return the message. 
+
 ### Relization: 
  read_file function   - Reads matrix from file and converts it into graph.
 ### class Graph:

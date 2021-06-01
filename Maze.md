@@ -33,20 +33,22 @@ Here is an example:
 
 ## class Maze
 
-    **Global Variables:**
+****Global Variables:****
 * ```FREE = 0```
 * ```MAZE_WALL = 1```
 * ```EXIT = 2```
 * ```PATH_TOKEN = 3```
 * ```TRIED_TOKEN = 4```
 
-    **Attributes:**
+
+****Attributes:****
 * ```maze```: The list of lists representing the maze.
 * ```_start```: The starting position of the maze; marked as -1 on the maze.
 * ```_exit```: The exit position of the maze; marked as 2 on the maze.
 * ```visualization```: The bool value; if true - visualization will be displayed.
 
-    **Methods:**
+
+****Methods:****
 * ```__init__```: takes the name of the file with the maze and the visualization parameter which is set to True by default; init the Maze object with all the attributes using the next method.
 * ```_build_maze```: Read the given file, creates a list of lists to save all the columns and rows of the maze; when ```-1``` or ```2``` is found it assigns this positions to ```self._start``` and ```self._end``` in accordance.
 * ```find_path```: Attempts to solve the maze by finding a path from the starting cell to the exit. Returns True if a path is found and False otherwise.
@@ -56,6 +58,7 @@ While solving the maze it changes cells, where:
         2 - exit;
         3 - found path;
         4 - tried cells.
+
 
 ### Algorithm
 Starting from the starting position, the algorithm selects the following steps as follows: **up, right, down, and left**.
@@ -69,10 +72,11 @@ The algorithm is repeated until a _finish is found_ or the algorithm returns to 
 If the visualization parameter is set to True, then at each step of the move selection the corresponding cell is marked with pink color when passing and grey if returning back.
 
 * ```_valid_move```: Returns True if the given cell position is a valid move.
-* ```_exit_found````: Helper method to determine if the exit was found. Return True if the given position is the end of the maze, otherwise - False.
+* ```_exit_found```: Helper method to determine if the exit was found. Return True if the given position is the end of the maze, otherwise - False.
 * ```_mark_tried```: Drops a ```TRIED_TOKEN``` at the given cell.
 * ```_mark_path```: Drops a ```PATH_TOKEN``` at the given cell.
 * ```__str__```: Returns a text-based representation of the maze.
+
 
 
 ## class _CellPosition

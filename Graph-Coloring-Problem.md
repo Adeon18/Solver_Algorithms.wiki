@@ -19,7 +19,7 @@ Congratulations!<br />
 ###  Output for number of colors = 3:<br />
 It is not possible to colour given graph in this number of colours.
 
-## Relization: 
+### Relization: 
  read_file function   - Reads matrix from file and converts it into graph.
 ### class Graph:
 ### Methods: 

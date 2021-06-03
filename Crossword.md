@@ -42,4 +42,4 @@ due to the fact that words can overlap each other, additional list of positions 
 in the end, all the symbols that got lost, are being recovered from that list
 
 final view of solved crossword is  
-![solved crossword](#)
+![solved crossword](https://github.com/Adeon18/Solver_Algorithms/blob/main/images/crossword_solved.png)

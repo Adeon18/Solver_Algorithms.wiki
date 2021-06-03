@@ -32,7 +32,13 @@ crow
 zebra
 ```
 algorithm uses backtracking and must find all the listed words in the field stated in file
-due to the fact that words can overlap each other, additional list of positions of all words is created
+search in all 8 directions around the letter is available
+if algorithm finds the letter that matches with the first letter of your word, it checks all 8 directions around for the second letter
+if it finds the needed letter, the algorithm continues search in that direction
+if the next letter in this direction does not match the next letter in our word, algorithm backtraks and erases all it had done
+if the word is finished, it is being saved and algorithm keeps going from the position where the last word started, checking the field row by row
+
+due to the fact that words can overlap each other, additional list of positions of all saved words is created
 in the end, all the symbols that got lost, are being recovered from that list
 
 final view of solved crossword is

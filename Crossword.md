@@ -41,5 +41,5 @@ if the word is finished, it is being saved and algorithm keeps going from the po
 due to the fact that words can overlap each other, additional list of positions of all saved words is created
 in the end, all the symbols that got lost, are being recovered from that list
 
-final view of solved crossword is
+final view of solved crossword is  
 ![solved crossword](#)
